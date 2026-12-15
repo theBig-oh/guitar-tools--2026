@@ -1,0 +1,106 @@
+/* Scale interval classes (data.scaleIntervals[].intClass[0]) */
+
+.tonic {
+  background-color: #f00;
+
+  &--border {
+    border-color: #f00;
+  }
+}
+
+.minSec {
+  background-color: #fa3;  
+
+  &--border {
+    border-color: #fa3;
+  }
+}
+
+.majSec {
+  background-color: #fc4;  
+
+  &--border {
+    border-color: #fc4;
+  }
+}
+
+.minThird {
+  background-color: #0e0;  
+
+  &--border {
+    border-color: #0e0;
+  }
+}
+
+.majThird {
+  background-color: #080;  
+
+  &--border {
+    border-color: #080;
+  }
+}
+
+.perFour {
+  background-color: #030;  
+
+  &--border {
+    border-color: #030;
+  }
+}
+
+.augFour {
+  background-color: #05f;  
+
+  &--border {
+    border-color: #05f;
+  }
+}
+
+.perFif {
+  background-color: #09f;  
+
+  &--border {
+    border-color: #09f;
+  }
+}
+
+.minSix {
+  background-color: #a0e;  
+
+  &--border {
+    border-color: #a0e;
+  }
+}
+
+.majSix {
+  background-color: #f0f;  
+
+  &--border {
+    border-color: #f0f;
+  }
+}
+
+.minSev {
+  background-color: #600;  
+
+  &--border {
+    border-color: #600;  
+
+  }
+}
+
+.majSev {
+  background-color: #900;  
+
+  &--border {
+    border-color: #900;
+  }
+}
+
+
+.scale-wrapper,
+.tuning--wrapper {
+  background-color: #e6e6e6;
+background-image: url("https://www.transparenttextures.com/patterns/concrete-wall.png");
+/* This is mostly intended for prototyping; please download the pattern and re-host for production environments. Thank you! */
+}
